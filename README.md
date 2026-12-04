@@ -10,6 +10,8 @@
 coverage](https://codecov.io/gh/ropensci-training/saperlipopette/graph/badge.svg)](https://app.codecov.io/gh/ropensci-training/saperlipopette)
 [![Status at rOpenSci Software Peer
 Review](https://badges.ropensci.org/754_status.svg)](https://github.com/ropensci/software-review/issues/754)
+[![status at
+JOSE](https://jose.theoj.org/papers/0bc994f7c0ce525563eb4151d3da986d/status.svg)](https://jose.theoj.org/papers/0bc994f7c0ce525563eb4151d3da986d)
 <!-- badges: end -->
 
 The goal of saperlipopette is to hold functions creating Git exercises,
@@ -75,10 +77,13 @@ case, the corresponding ohshitgit entry.
 library("saperlipopette")
 parent_path <- withr::local_tempdir()
 path <- exo_one_small_change(parent_path)
-#> ℹ Follow along in /tmp/Rtmp3fVeqS/fileee183ff154a9/one-small-change
+#> Registered S3 method overwritten by 'gert':
+#>   method                        from          
+#>   format.rd_section_gitcommands saperlipopette
+#> ℹ Follow along in /tmp/Rtmpr4tbQg/file64014a2765dd/one-small-change
 # what's in path
 fs::dir_tree(path)
-#> /tmp/Rtmp3fVeqS/fileee183ff154a9/one-small-change
+#> /tmp/Rtmpr4tbQg/file64014a2765dd/one-small-change
 #> ├── R
 #> └── bla
 # with Git in a command line: git log
@@ -132,7 +137,7 @@ building documentation.
 ``` r
 parent_path <- withr::local_tempdir()
 path <- exo_one_small_change(parent_path)
-#> ℹ Follow along in /tmp/Rtmp3fVeqS/fileee187fbd5a93/one-small-change
+#> ℹ Follow along in /tmp/Rtmpr4tbQg/file640145bfec09/one-small-change
 gert::git_log(repo = path)
 #> # A tibble: 2 × 6
 #>   commit                          author time                files merge message
@@ -141,7 +146,7 @@ gert::git_log(repo = path)
 #> 2 e227ecc55e421f70b6e30602e6a2ee… Jane … 2023-12-15 16:25:00     2 FALSE "First…
 parent_path2 <- withr::local_tempdir()
 path2 <- exo_one_small_change(parent_path2)
-#> ℹ Follow along in /tmp/Rtmp3fVeqS/fileee185d0d874e/one-small-change
+#> ℹ Follow along in /tmp/Rtmpr4tbQg/file64011806077c/one-small-change
 gert::git_log(repo = path2)
 #> # A tibble: 2 × 6
 #>   commit                          author time                files merge message
@@ -160,10 +165,10 @@ library("saperlipopette")
 withr::local_language("fr")
 parent_path <- withr::local_tempdir()
 path <- exo_one_small_change(parent_path)
-#> ℹ Follow along in /tmp/Rtmp3fVeqS/fileee184cf6259b/one-small-change
+#> ℹ L'exercice attend dans /tmp/Rtmpr4tbQg/file6401fc6e534/one-small-change !
 # what's in path
 fs::dir_tree(path)
-#> /tmp/Rtmp3fVeqS/fileee184cf6259b/one-small-change
+#> /tmp/Rtmpr4tbQg/file6401fc6e534/one-small-change
 #> ├── R
 #> └── bla
 # with Git in a command line: git log
