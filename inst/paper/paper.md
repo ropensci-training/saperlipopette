@@ -32,7 +32,7 @@ Competent use of version control software improves the software development prod
 Improving one’s version control skills beyond the basics quickly pays off in time gains, for instance by using dedicated commands to undo changes instead of manually deleting and copy-pasting. 
 It also reduces the risks of losing work as one knows how to avoid mistakes and how to recover from them. Git is the most popular version control tool and furthermore, a huge part of the world’s open-source software development happens on GitHub, and to a lesser extent on GitLab and Codeberg, which all use Git. 
 However, Git is notoriously confusing and difficult to learn [@Sharma_2025], which makes upskilling potentially daunting. 
-The difficulty of learning Git is even greater for a non-English speakers.
+The difficulty of learning Git is even greater for non-English speakers.
 
 
 The target audience of saperlipopette consists of professionals developing software who usually work with R and know basic Git commands such as add, commit, push, and pull, and who understand a bit about branches, but are not yet fluent, and therefore underuse Git’s palette of features. 
