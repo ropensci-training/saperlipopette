@@ -19,7 +19,7 @@ Its references include links to materials of tutorials/workshops using saperlipo
 
 In practice here's how we teach with saperlipopette:
 
-## Preparation instructions
+## Preparation instructions
 
 We prepare installation instructions before the workshop, including Git and saperlipopette. In theory, saperlipopette is used to teach Git to people who already use it so they probably have some sort of Git set up.
 
