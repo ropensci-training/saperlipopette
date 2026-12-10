@@ -35,7 +35,7 @@ However, Git is notoriously confusing and difficult to learn [@Sharma_2025], whi
 The difficulty of learning Git is even greater for non-English speakers.
 
 
-The target audience of saperlipopette consists of professionals developing software who usually work with R and know basic Git commands such as add, commit, push, and pull, and who understand a bit about branches, but are not yet fluent, and therefore underuse Git’s palette of features. 
+The target audience of saperlipopette consists of professionals developing software who have a working familiarity with R and know some basic Git commands such as add, commit, push, and pull. They may understand a little about branches, but are not yet fluent with Git and therefore underuse Git's palette of features.
 The package is suitable for instructors to use as a safe practice environment during workshops when live-coding and running hands-on exercises, as well for for self-guided learners.
 
 
