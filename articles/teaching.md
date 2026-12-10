@@ -13,7 +13,7 @@ tutorials/workshops using saperlipopette.
 
 In practice here’s how we teach with saperlipopette:
 
-\## Preparation instructions
+## Preparation instructions
 
 We prepare installation instructions before the workshop, including Git
 and saperlipopette. In theory, saperlipopette is used to teach Git to
