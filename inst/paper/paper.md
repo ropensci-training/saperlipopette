@@ -48,7 +48,7 @@ Together Maëlle and Yanina have translated the exercises and training materials
 
 [^1]: The package’s initial set of functions covered “Oh Shit, Git”, which inspired the package name: “saperlipopette” is an old-fashioned curse word in French, Maëlle's native language.
 
-This package provides learners with currently 18 exercises based on active learning pedagogical strategies of working on authentic tasks, with guided practice. Each exercise is focused on a realistic and useful scenario, such as undoing a change or using Git’s time machine to repair a project, and which are each recreated in a small throw-away directory. 
+This package provides learners with currently 18 exercises based on active learning pedagogical strategies of working on authentic tasks, with guided practice. Each exercise is focused on a realistic and useful scenario, such as undoing a change or using Git’s time machine to repair a project, and which are each recreated in a small temporary directory. 
 Exercises are local, meaning users can practice on their machines, with the tools they are already familiar with or are trying to become familiar with: Git on the command line, Git with an interface such as RStudio IDE or Positron IDE, or other general-purpose Git clients. 
 This approach helps reduce the learners’ cognitive load as recreating an exercise is only ever an R function call away. Users can practice anytime they want, even getting a refresher on a command before applying it to their real work project as scaffolding strategy. 
 
