@@ -23,7 +23,7 @@ bibliography: paper.bib
 Git has a challenging learning curve, but it is crucial for both individual and team software development practices to have a good command of a wide set of Git features beyond the basics. 
 We present saperlipopette; an open-source, MIT-licensed R package (library) aimed at providing hands-on, low-stakes practice opportunities for Git users to improve their version control skills. 
 We have used this package in several training sessions, online and in person, in English, French and Spanish to teach more advanced Git skills. 
-While saperlipopette is best suited for R users, the approach of launching exercises through a single command, creating a (temporary) folder with a Git playground, providing instructions and hints, could be-reused for creating a library or CLI in any language. 
+While saperlipopette is best suited for R users, the approach of launching exercises through a single command, creating a (temporary) folder with a Git playground, providing instructions and hints, could be-reused for creating a library or command-line interface (CLI) in any language. 
 Even the actual scenarios and guidance could be re-used and ported to another language.
 
 # Statement of need
@@ -32,10 +32,10 @@ Competent use of version control software improves the software development prod
 Improving one’s version control skills beyond the basics quickly pays off in time gains, for instance by using dedicated commands to undo changes instead of manually deleting and copy-pasting. 
 It also reduces the risks of losing work as one knows how to avoid mistakes and how to recover from them. Git is the most popular version control tool and furthermore, a huge part of the world’s open-source software development happens on GitHub, and to a lesser extent on GitLab and Codeberg, which all use Git. 
 However, Git is notoriously confusing and difficult to learn [@Sharma_2025], which makes upskilling potentially daunting. 
-The difficulty of learning Git is even greater for a non-English speakers.
+The difficulty of learning Git is even greater for non-English speakers; like learning programming in general [@guo2018].
 
 
-The target audience of saperlipopette consists of professionals developing software who usually work with R and know basic Git commands such as add, commit, push, and pull, and who understand a bit about branches, but are not yet fluent, and therefore underuse Git’s palette of features. 
+The target audience of saperlipopette consists of professionals developing software who have a working familiarity with R and know some basic Git commands such as add, commit, push, and pull. They may understand a little about branches, but are not yet fluent with Git and therefore underuse Git's palette of features.
 The package is suitable for instructors to use as a safe practice environment during workshops when live-coding and running hands-on exercises, as well for for self-guided learners.
 
 
@@ -44,11 +44,11 @@ The package is suitable for instructors to use as a safe practice environment du
 Maëlle Salmon was inspired to create saperlipopette [https://docs.ropensci.org/saperlipopette/](https://docs.ropensci.org/saperlipopette/) after she read the “Git in Practice” book [@mcquaid2014] and the “Oh Shit, Git\!”[^1] website [@sylormiller]. She designed this R package as a tool for locally practicing advanced Git commands, which are not usually taught at beginners workshops and as a way to bridge the gap between knowing about techniques and applying them in day-to-day work. 
 She built saperlipopette on top of gert [@gert] and usethis [@usethis].
 Next, Yanina Bellini Saibene joined the team to help translate exercises and to develop training curricula and workshops, which influenced the documentation and contents of the software. 
-Together Maëlle and Yanina have translated the exercises and training materials for saperlipopette into English, French, and Spanish, and have used it to provide advanced Git training as part of the rOpenSci Champions Program Training.
+Together Maëlle and Yanina have translated the exercises and training materials [@salmon_2026_18457383;@salmon_2026_18457425;@salmon_2026_18457484;@salmon_2026_18457460] for saperlipopette into English, French, and Spanish, and have used it to provide advanced Git training as part of the rOpenSci Champions Program Training.
 
 [^1]: The package’s initial set of functions covered “Oh Shit, Git”, which inspired the package name: “saperlipopette” is an old-fashioned curse word in French, Maëlle's native language.
 
-This package provides learners with a dozen exercises based on active learning pedagogical strategies of working on authentic tasks, with guided practice. Each exercise is focussed on a realistic and useful scenario, such as undoing a change or using Git’s time machine to repair a project, and which are each recreated in a small throw-away directory. 
+This package provides learners with currently 18 exercises based on active learning pedagogical strategies of working on authentic tasks, with guided practice. Each exercise is focused on a realistic and useful scenario, such as undoing a change or using Git’s time machine to repair a project, and which are each recreated in a small temporary directory. 
 Exercises are local, meaning users can practice on their machines, with the tools they are already familiar with or are trying to become familiar with: Git on the command line, Git with an interface such as RStudio IDE or Positron IDE, or other general-purpose Git clients. 
 This approach helps reduce the learners’ cognitive load as recreating an exercise is only ever an R function call away. Users can practice anytime they want, even getting a refresher on a command before applying it to their real work project as scaffolding strategy. 
 
@@ -59,7 +59,7 @@ Lastly, from a trainer’s perspective, saperlipopette’s ready-made exercises 
 
 # Pedagogical content of the software
 
-Functions, therefore exercises, are organized in three categories in the package’s online reference index: “Tools to check your set up”, “Exercises inspired from Oh shit Git\!”, “Clean history”, “Use history”. The documentation for each exercise states which Git commands it uses. 
+Functions, therefore exercises, are organized in four categories in the package’s online reference index: “Tools to check your set up”, “Exercises inspired from Oh shit Git\!”, “Clean history”, “Use history”. The documentation for each exercise states which Git commands it uses. 
 One could type “reset” in the search bar of the [documentation website](https://docs.ropensci.org/saperlipopette/) to find the relevant exercise(s).
 
 Table 1\. Overview of the Git scenarios, main concepts and commands covered in *saperlipopette*
